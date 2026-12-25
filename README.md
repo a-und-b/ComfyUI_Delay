@@ -2,8 +2,6 @@
 
 # AB Delay: pause a workflow for ComfyUI
 
-**Wait a set number of seconds at any point of a graph, then pass the value on unchanged.**
-
 <br />
 
 [![Star this repo](https://img.shields.io/github/stars/a-und-b/ComfyUI_Delay?style=for-the-badge&logo=github&label=Star&color=yellow)](https://github.com/a-und-b/ComfyUI_Delay/stargazers)
@@ -16,7 +14,7 @@
 
 <br />
 
-<img src="assets/banner-readme.png" align="top" width="100%" alt="A signal reaches the AB Delay node, waits, then runs on unchanged">
+<img src="assets/banner-readme.png" align="top" width="100%" alt="AB Delay: Wait a set number of seconds at any point of a graph, then pass the value on unchanged.">
 <img src="example_workflows/ab-delay-pause-between-nodes-preview.png" align="top" width="100%" alt="A text passes through AB Delay, which waits two seconds, into Preview as Text">
 
 ---
