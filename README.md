@@ -1,5 +1,7 @@
 <div align="center">
 
+![A signal reaches the AB Delay node, waits, then runs on unchanged](assets/banner.png)
+
 # AB Delay: pause a workflow for ComfyUI
 
 **Wait a set number of seconds at any point of a graph, then pass the value on unchanged.**
