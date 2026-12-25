@@ -16,7 +16,7 @@
 
 <br />
 
-<img src="assets/banner.png" align="top" width="100%" alt="A signal reaches the AB Delay node, waits, then runs on unchanged">
+<img src="assets/banner-readme.png" align="top" width="100%" alt="A signal reaches the AB Delay node, waits, then runs on unchanged">
 <img src="example_workflows/ab-delay-pause-between-nodes-preview.png" align="top" width="100%" alt="A text passes through AB Delay, which waits two seconds, into Preview as Text">
 
 ---
